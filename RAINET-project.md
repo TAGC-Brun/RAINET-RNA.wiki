@@ -13,9 +13,9 @@ Diogo M. Ribeiro 1, Andreas Zanzoni 1, Lionel Spinelli 1, Riccardo Delli Ponti 2
 
 2 - Centre for Genomic Regulation (CRG), The Barcelona Institute of Science and Technology, Dr Aiguader 88, 08003 Barcelona, Spain
 
-3 - Universitat Pompeu Fabra (UPF), 08003 Barcelona4 , Spain
+3 - Universitat Pompeu Fabra (UPF), 08003 Barcelona, Spain
 
-4 - Institucio Catalana de Recerca i Estudis Avançats (ICREA), 23 Passeig Lluıs Companys, 08010 Barcelona5 - , Spain
+4 - Institucio Catalana de Recerca i Estudis Avançats (ICREA), 23 Passeig Lluıs Companys, 08010 Barcelona, Spain
 
 5 - CNRS, Marseille, France
 
@@ -27,10 +27,12 @@ The src directory contains our Python and R scripts.
 
 ## Supported OS and required software:
 
-* Linux 
+* Linux
+* Bash 4.3
+* SQLite 2.8
 * R v3.0.2
 * Python 2.7
-
+* python packages: sqlalchemy, pandas, numpy, igraph, pickle
 
 ## Contacts:
 christine-g.brun@inserm.fr
