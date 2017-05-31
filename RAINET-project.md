@@ -4,6 +4,9 @@ RAINET: Towards the understanding of **R**N**A**-protein **I**nteraction **NET**
 
 This github page contains the source code associated to the Ribeiro _et al._ publication. All resulting data and plots will be published elsewhere.
 
+This project aimed at identifying human long non-coding RNAs likely to scaffold protein complexes. 
+
+
 ## Authors:
 
 Diogo M. Ribeiro 1, Andreas Zanzoni 1, Lionel Spinelli 1, Riccardo Delli Ponti 2,3, Gian Gaetano Tartaglia 2,3,4, Christine Brun 1,5
@@ -20,10 +23,11 @@ Diogo M. Ribeiro 1, Andreas Zanzoni 1, Lionel Spinelli 1, Riccardo Delli Ponti 2
 5 - CNRS, Marseille, France
 
 
+## Pipeline description:
 
-## Description:
+* The src directory contains our Python and R scripts.
 
-The src directory contains our Python and R scripts.
+
 
 ## Supported OS and required software:
 
@@ -38,3 +42,7 @@ The src directory contains our Python and R scripts.
 christine-g.brun@inserm.fr
 
 gian.tartaglia@crg.eu
+
+Diogo Ribeiro,
+
+31 May, 2017
