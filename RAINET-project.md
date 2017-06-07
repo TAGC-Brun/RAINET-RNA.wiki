@@ -23,21 +23,6 @@ Diogo M. Ribeiro 1, Andreas Zanzoni 1, Lionel Spinelli 1, Riccardo Delli Ponti 2
 5 - CNRS, Marseille, France
 
 
-## Pipeline description:
-
-* The src directory contains our Python and R scripts.
-
-
-
-## Supported OS and required software:
-
-* Linux
-* Bash 4.3
-* SQLite 2.8
-* R v3.0.2
-* Python 2.7
-* python packages: sqlalchemy, pandas, numpy, igraph, pickle
-
 ## Contacts:
 christine-g.brun@inserm.fr
 
