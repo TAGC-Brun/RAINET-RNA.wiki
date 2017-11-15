@@ -2,7 +2,7 @@
 
 RAINET: Towards the understanding of **R**N**A**-protein **I**nteraction **NET**works.
 
-This github page contains the source code associated to the Ribeiro _et al._ publication. All resulting data and plots will be published elsewhere.
+This github page contains the source code associated to the Ribeiro et al. 2017 Nucleic Acids Research publication entitled "Protein complex scaffolding predicted as a prevalent function of long non-coding RNAs".
 
 This project aimed at identifying human long non-coding RNAs likely to scaffold protein complexes. 
 
